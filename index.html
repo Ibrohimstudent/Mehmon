@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mehmon - Travel to Uzbekistan</title>
+    <link  rel="icon" type="image/png" href="./images/mehmon_logoo.png">
+    <meta name="description" content="Discover Uzbekistan's ancient cities, national cuisine, and famous hospitality. Plan your trip to Samarkand, Bukhara, Khiva and Tashkent.">
+    <link rel="canonical" href="https://mehmon.uz" />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Mehmon - Travel to Uzbekistan" />
+    <meta property="og:description" content="Discover Uzbekistan's ancient cities, national cuisine, and famous hospitality." />
+    <meta property="og:image" content="https://mehmon.uz/images/og-image.jpg" />
+    <meta property="og:url" content="https://mehmon.uz" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mehmon - Travel to Uzbekistan" />
+    <meta name="twitter:description" content="Discover Uzbekistan's ancient cities, national cuisine, and famous hospitality." />
+    <meta name="twitter:image" content="https://mehmon.uz/images/twitter-image.jpg" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Mehmon - Travel to Uzbekistan",
+      "url": "https://mehmon.uz/",
+      "description": "Discover Uzbekistan's ancient cities, national cuisine, and famous hospitality.",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://mehmon.uz/?search={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+    <link rel="stylesheet" href="./main.css">
+   
+</head>
+<body>
+    <!-- Skip to content link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <img class="logo_mehmon" src="./images/mehmon_logoo.png" alt="">
+            </a>
+            
+            <!-- Mobile menu -->
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            
+            <nav id="mainNav" aria-label="Main navigation">
+                <ul>
+                    <li><a href="#places">Places</a></li>
+                    <li><a href="#food">Food</a></li>
+                    <li><a href="#car-rental">Car Rental</a></li>
+                    <li><a href="#hotels">Hotels</a></li>
+                    <li><a href="#emergency">Emergency</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <video autoplay muted loop class="hero-video" >
+            <source src="./videos/back_video.mov" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Uzbekistan</h1>
+            <p class="hero-subtitle">Experience incredible history, rich culture, and warm hospitality at the heart of the Great Silk Road</p>
+        </div>
+    </section>
+
+    <!-- Main content -->
+    <main id="main-content">
+        <!-- Must-see Section -->
+        <section id="mustsee" class="mustsee-section">
+            <div class="container">
+                <h2 class="section-title">Famous Places</h2>
+                
+                <div class="mustsee-tabs">
+                    <div class="city-tab active" data-city="tashkent">Tashkent</div>
+                    <div class="city-tab" data-city="samarkand">Samarkand</div>
+                    <div class="city-tab" data-city="bukhara">Bukhara</div>
+                </div>
+                
+                <div class="attractions-grid">
+                    <!-- Tashkent Attractions -->
+                    <div class="attraction-card active" data-city="tashkent" data-id="chorsu">
+                        <img src="https://img.pac.ru/landmarks/512552/big/FA8A8861C0A880143FFAC950624A370A.jpg" alt="Chorsu Bazaar in Tashkent" class="attraction-image" loading="lazy">
+                        <div class="attraction-content">
+                            <h3 class="attraction-name">Chorsu Bazaar</h3>
+                            <p class="attraction-desc">Historic market under a blue dome, offering spices, traditional crafts and local foods.</p>
+                            <div class="attraction-actions">
+                                <a href="#chorsu-details" class="btn">Details</a>
+                                <a href="https://yandex.com/maps/10335/tashkent/" target="_blank" rel="noopener" class="btn btn-outline">Directions</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="attraction-card active" data-city="tashkent" data-id="tvtower">
+                        <img src="https://i.pinimg.com/736x/ce/88/82/ce8882e2f8111c6a19f99e79a95e76c2.jpg" alt="Tashkent TV Tower" class="attraction-image" loading="lazy">
+                        <div class="attraction-content">
+                            <h3 class="attraction-name">Tashkent TV Tower</h3>
+                            <p class="attraction-desc">375-meter tower with observation deck offering panoramic views of the city.</p>
+                            <div class="attraction-actions">
+                                <a href="#tvtower-details" class="btn">Details</a>
+                                <a href="https://yandex.com/maps/10335/tashkent/" target="_blank" rel="noopener" class="btn btn-outline">Directions</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="attraction-card active" data-city="tashkent" data-id="amirtemur">
+                        <img src="https://live.staticflickr.com/1928/44764002534_3b8c503fe3_b.jpg" alt="Amir Temur Square" class="attraction-image" loading="lazy">
+                        <div class="attraction-content">
+                            <h3 class="attraction-name">Amir Temur Square</h3>
+                            <p class="attraction-desc">The main town square in Tashkent with statue of the great conqueror Amir Timur.</p>
+                            <div class="attraction-actions">
+                                <a href="#amirtemur-details" class="btn">Details</a>
+                                <a href="https://yandex.com/maps/10335/tashkent/" target="_blank" rel="noopener" class="btn btn-outline">Directions</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Samarkand Attractions -->
+                    <div class="attraction-card" data-city="samarkand" data-id="registan">
+                        <img src="./images/registan-square1.jpg" alt="Registan Square in Samarkand" class="attraction-image" loading="lazy">
+                        <div class="attraction-content">
+                            <h3 class="attraction-name">Registan Square</h3>
+                            <p class="attraction-desc">The heart of ancient Samarkand with three magnificent madrasahs.</p>
+                            <div class="attraction-actions">
+                                <a href="#registan-details" class="btn">Details</a>
+                                <a href="https://yandex.com/maps/10335/samarkand/" target="_blank" rel="noopener" class="btn btn-outline">Directions</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="attraction-card" data-city="samarkand" data-id="bibikhanym">
+                        <img src="./images/Bibikhanum_mosque1.jpg" alt="Bibi-Khanym Mosque" class="attraction-image" loading="lazy">
+                        <div class="attraction-content">
+                            <h3 class="attraction-name">Bibi-Khanym Mosque</h3>
+                            <p class="attraction-desc">One of the largest and most magnificent mosques in the Islamic world.</p>
+                            <div class="attraction-actions">
+                                <a href="#bibikhanym-details" class="btn">Details</a>
+                                <a href="https://yandex.com/maps/10335/samarkand/" target="_blank" rel="noopener" class="btn btn-outline">Directions</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="attraction-card" data-city="samarkand" data-id="bibikhanym">
+                        <img src="./images/AmirTemur.jpg" alt="Bibi-Khanym Mosque" class="attraction-image" loading="lazy">
+                        <div class="attraction-content">
+                            <h3 class="attraction-name">Amir Temur Mausoleum</h3>
+                            <p class="attraction-desc">One of the largest and most magnificent mosques in the Islamic world.</p>
+                            <div class="attraction-actions">
+                                <a href="#bibikhanym-details" class="btn">Details</a>
+                                <a href="https://yandex.com/maps/10335/samarkand/" target="_blank" rel="noopener" class="btn btn-outline">Directions</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Bukhara Attractions -->
+                    <div class="attraction-card" data-city="bukhara" data-id="ark">
+                        <img src="./images/ark1.jpg" alt="Ark Fortress in Bukhara" class="attraction-image" loading="lazy">
+                        <div class="attraction-content">
+                            <h3 class="attraction-name">Ark Fortress</h3>
+                            <p class="attraction-desc">Ancient fortress that served as a palace for the rulers of Bukhara.</p>
+                            <div class="attraction-actions">
+                                <a href="#ark-details" class="btn">Details</a>
+                                <a href="https://yandex.com/maps/10335/bukhara/" target="_blank" rel="noopener" class="btn btn-outline">Directions</a>
+                            </div>
+                        </div>
+                    </div> 
+                    
+                    <div class="attraction-card" data-city="bukhara" data-id="ark">
+                        <img src="./images/kukaldosh.jpg" alt="Ark Fortress in Bukhara" class="attraction-image" loading="lazy">
+                        <div class="attraction-content">
+                            <h3 class="attraction-name">Kokaldosh Madrasah</h3>
+                            <p class="attraction-desc">Ancient fortress that served as a palace for the rulers of Bukhara.</p>
+                            <div class="attraction-actions">
+                                <a href="#ark-details" class="btn">Details</a>
+                                <a href="https://yandex.com/maps/10335/bukhara/" target="_blank" rel="noopener" class="btn btn-outline">Directions</a>
+                            </div>
+                        </div>
+                    </div>   
+                    
+                    <div class="attraction-card" data-city="bukhara" data-id="ark">
+                        <img src="./images/yettipir.jpg" alt="Ark Fortress in Bukhara" class="attraction-image" loading="lazy">
+                        <div class="attraction-content">
+                            <h3 class="attraction-name">Yetti Pir Mausoleum</h3>
+                            <p class="attraction-desc">Ancient fortress that served as a palace for the rulers of Bukhara.</p>
+                            <div class="attraction-actions">
+                                <a href="#ark-details" class="btn">Details</a>
+                                <a href="https://yandex.com/maps/10335/bukhara/" target="_blank" rel="noopener" class="btn btn-outline">Directions</a>
+                            </div>
+                        </div>
+                    </div>    
+                </div>
+            </div>
+        </section>
+
+        <!-- Food Section -->
+        <section id="food" class="food-section">
+            <div class="container">
+                <h2 class="section-title">National Cuisine</h2>
+                <div class="restaurant-grid">
+                    <div class="restaurant-card active" data-id="beshqozon">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Traditional Uzbek plov dish" class="restaurant-image" loading="lazy">
+                        <div class="restaurant-content">
+                            <h3 class="restaurant-name">Beshqozon</h3>
+                            <p class="restaurant-desc">Serving traditional plov following authentic recipes since 1999.</p>
+                            <div class="restaurant-info">
+                                <span><i class="fas fa-clock"></i> 10:00 - 22:00</span>
+                                <span><i class="fas fa-star"></i> 4.8</span>
+                            </div>
+                            <a href="#beshqozon-details" class="btn">Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="restaurant-card active" data-id="caravan">
+                        <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Uzbek samsa pastries" class="restaurant-image" loading="lazy">
+                        <div class="restaurant-content">
+                            <h3 class="restaurant-name">Caravan</h3>
+                            <p class="restaurant-desc">Traditional Uzbek dishes with modern interpretations. Try our signature samsa and kebabs.</p>
+                            <div class="restaurant-info">
+                                <span><i class="fas fa-clock"></i> 11:00 - 23:00</span>
+                                <span><i class="fas fa-star"></i> 4.5</span>
+                            </div>
+                            <a href="#caravan-details" class="btn">Details</a>
+                        </div>
+                    </div>
+                    
+                    <div class="restaurant-card active" data-id="plovcenter">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Chefs preparing plov in large kazan" class="restaurant-image" loading="lazy">
+                        <div class="restaurant-content">
+                            <h3 class="restaurant-name">Plov Center</h3>
+                            <p class="restaurant-desc">Five varieties of traditional plov prepared by master chefs following authentic recipes.</p>
+                            <div class="restaurant-info">
+                                <span><i class="fas fa-clock"></i> 09:00 - 20:00</span>
+                                <span><i class="fas fa-star"></i> 4.7</span>
+                            </div>
+                            <a href="#plovcenter-details" class="btn">Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Car Rental Section -->
+        <section id="car-rental" class="car-rental-section">
+            <div class="container">
+                <h2 class="section-title">Car Rental Services</h2>
+                
+                <div class="cars-grid">
+                    <div class="car-card active" data-id="economy">
+                        <img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Economy car" class="car-image" loading="lazy">
+                        <div class="car-content">
+                            <h3 class="car-name">Economy Class</h3>
+                            <p class="car-desc">Perfect for city driving and short trips. Fuel efficient and easy to park.</p>
+                            <div class="car-features">
+                                <span class="car-feature">5 Seats</span>
+                                <span class="car-feature">Automatic</span>
+                                <span class="car-feature">A/C</span>
+                            </div>
+                            <div class="car-price">From $25/day</div>
+                            <a href="#rent-economy" class="btn">Rent Now</a>
+                        </div>
+                    </div>
+                    
+                    <div class="car-card active" data-id="suv">
+                        <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="SUV car" class="car-image" loading="lazy">
+                        <div class="car-content">
+                            <h3 class="car-name">SUV</h3>
+                            <p class="car-desc">Comfortable for family trips and off-road adventures. Spacious and powerful.</p>
+                            <div class="car-features">
+                                <span class="car-feature">7 Seats</span>
+                                <span class="car-feature">4WD</span>
+                                <span class="car-feature">A/C</span>
+                            </div>
+                            <div class="car-price">From $50/day</div>
+                            <a href="#rent-suv" class="btn">Rent Now</a>
+                        </div>
+                    </div>
+                    
+                    <div class="car-card active" data-id="luxury">
+                        <img src="./images/bmw.jpeg" alt="Luxury car" class="car-image" loading="lazy">
+                        <div class="car-content">
+                            <h3 class="car-name">Luxury Class</h3>
+                            <p class="car-desc">Travel in style and comfort. Perfect for business trips and special occasions.</p>
+                            <div class="car-features">
+                                <span class="car-feature">4 Seats</span>
+                                <span class="car-feature">Premium</span>
+                                <span class="car-feature">All Features</span>
+                            </div>
+                            <div class="car-price">From $100/day</div>
+                            <a href="#rent-luxury" class="btn">Rent Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hotels Section -->
+        <section id="hotels" class="hotels-section">
+            <div class="container">
+                <h2 class="section-title">Recommended Hotels</h2>
+                <div class="hotels-grid">
+                    <div class="hotel-card active" data-id="uzbekistan">
+                        <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Uzbekistan Hotel exterior" class="hotel-image" loading="lazy">
+                        <div class="hotel-content">
+                            <h3 class="hotel-name">Uzbekistan Hotel</h3>
+                            <p class="hotel-desc">Historic hotel in the center of Tashkent offering luxurious rooms with traditional hospitality.</p>
+                            <div class="hotel-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <a href="https://hotel-uz.com/en-gb/booking/" class="btn">Book Now</a>
+                        </div>
+                    </div>
+                    
+                    <div class="hotel-card active" data-id="hyatt">
+                        <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Hyatt Regency hotel lobby" class="hotel-image" loading="lazy">
+                        <div class="hotel-content">
+                            <h3 class="hotel-name">Hyatt Regency Tashkent</h3>
+                            <p class="hotel-desc">Modern luxury in Tashkent's diplomatic quarter with traditional hospitality.</p>
+                            <div class="hotel-rating">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star-half-alt"></i>
+                            </div>
+                            <a href="https://www.hyatt.com/hyatt-regency/en-US/tasrt-hyatt-regency-tashkent" class="btn">Book Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emergency Section -->
+        <section id="emergency" class="emergency-section">
+            <div class="container">
+                <h2 class="section-title">Emergency Contacts</h2>
+                <div class="emergency-grid">
+                    <div class="emergency-card active">
+                        <i class="fas fa-shield-alt fa-3x" aria-hidden="true"></i>
+                        <div class="emergency-number">102</div>
+                        <h3 class="emergency-name">Police</h3>
+                        <p>Emergency police assistance</p>
+                        <a href="tel:102" class="emergency-call">Call Now</a>
+                    </div>
+                    
+                    <div class="emergency-card active">
+                        <i class="fas fa-ambulance fa-3x" aria-hidden="true"></i>
+                        <div class="emergency-number">103</div>
+                        <h3 class="emergency-name">Ambulance</h3>
+                        <p>Medical emergencies</p>
+                        <a href="tel:103" class="emergency-call">Call Now</a>
+                    </div>
+                    
+                    <div class="emergency-card active">
+                        <i class="fas fa-fire-extinguisher fa-3x" aria-hidden="true"></i>
+                        <div class="emergency-number">101</div>
+                        <h3 class="emergency-name">Fire Department</h3>
+                        <p>Fire emergencies</p>
+                        <a href="tel:101" class="emergency-call">Call Now</a>
+                    </div>
+                    
+                    <div class="emergency-card active">
+                        <i class="fas fa-user-shield fa-3x" aria-hidden="true"></i>
+                        <div class="emergency-number">1173</div>
+                        <h3 class="emergency-name">Tourist Police</h3>
+                        <p>Special assistance for tourists</p>
+                        <a href="tel:1173" class="emergency-call">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                        <img class="logo_mehmon" src="./images/mehmon_logoo.png" alt="">
+                    <p class="footer-desc">Your guide to discovering Uzbekistan's beautiful culture, history, and cuisine.</p>
+                    <div class="social-icons">
+                        <a href="https://www.instagram.com/explore/tags/uzbekistan/" class="social-icon" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-icon" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-icon" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-container">
+                    <h4 class="footer-heading">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#places">Places</a></li>
+                        <li><a href="#food">Food</a></li>
+                        <li><a href="#car-rental">Car Rental</a></li>
+                        <li><a href="#hotels">Hotels</a></li>
+                        <li><a href="#emergency">Emergency</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links-container">
+                    <h4 class="footer-heading">Contact</h4>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Silk Road, Tashkent</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+998970032266">+998 97 003 22 66</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@mehmon.com">info@mehmon.com</a></li>
+                    </ul>
+                    <div class="contact-info">
+                        <a href="https://www.instagram.com/explore/tags/uzbekistan/" target="_blank" rel="noopener" class="social-link">
+                            <i class="fab fa-instagram"></i> Instagram
+                        </a>
+                        <a href="tel:+998970032266" class="social-link">
+                            <i class="fas fa-phone"></i> +998 97 003 22 66
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Mehmon. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal for details -->
+    <div class="modal" id="cityModal" aria-hidden="true" role="dialog">
+        <div class="modal-content">
+            <button class="close-modal" aria-label="Close modal">&times;</button>
+            <div class="modal-header">
+                <h2 id="modalTitle" class="modal-title">Place Details</h2>
+                <p id="modalSubtitle" class="modal-subtitle"></p>
+            </div>
+            <div class="modal-body" id="modalContent"></div>
+        </div>
+    </div>
+
+    <!-- Toast notification -->
+    <div class="toast" id="toast"></div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
